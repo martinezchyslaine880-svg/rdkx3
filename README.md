@@ -1,0 +1,9 @@
+﻿# rdkx3
+
+RDK X3 project backup archive.
+
+Archive file: `rdkx3.zip`
+
+SHA256:
+
+`36EEDBB9860C88F79440DEE764E21A6283E91AF3795642152EDF716C562D7D44`
